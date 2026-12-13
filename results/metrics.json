@@ -1,0 +1,193 @@
+{
+  "dataset": "Senti4SD",
+  "revision": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+  "raw": {
+    "train": 3097,
+    "test": 1326
+  },
+  "train": {
+    "negative": 828,
+    "positive": 1039,
+    "neutral": 1158
+  },
+  "test": {
+    "positive": 441,
+    "neutral": 491,
+    "negative": 347
+  },
+  "binary": {
+    "Klasa większościowa": {
+      "n": 788,
+      "accuracy": 0.5596446700507615,
+      "macro_f1": 0.35882831570382423,
+      "classes": {
+        "negatywny": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 347
+        },
+        "pozytywny": {
+          "precision": 0.5596446700507615,
+          "recall": 1.0,
+          "f1": 0.7176566314076485,
+          "support": 441
+        }
+      },
+      "matrix": [
+        [
+          0,
+          347
+        ],
+        [
+          0,
+          441
+        ]
+      ]
+    },
+    "senti4sd-tfidf-lr-v1": {
+      "n": 788,
+      "accuracy": 0.9416243654822335,
+      "macro_f1": 0.9410467423478515,
+      "classes": {
+        "negatywny": {
+          "precision": 0.9146005509641874,
+          "recall": 0.9567723342939481,
+          "f1": 0.9352112676056338,
+          "support": 347
+        },
+        "pozytywny": {
+          "precision": 0.9647058823529412,
+          "recall": 0.9297052154195011,
+          "f1": 0.9468822170900693,
+          "support": 441
+        }
+      },
+      "matrix": [
+        [
+          332,
+          15
+        ],
+        [
+          31,
+          410
+        ]
+      ]
+    },
+    "cardiffnlp/twitter-roberta-base-sentiment-latest": {
+      "n": 788,
+      "accuracy": 0.9378172588832487,
+      "macro_f1": 0.9372789811814202,
+      "classes": {
+        "negatywny": {
+          "precision": 0.904891304347826,
+          "recall": 0.9596541786743515,
+          "f1": 0.9314685314685315,
+          "support": 347
+        },
+        "pozytywny": {
+          "precision": 0.9666666666666667,
+          "recall": 0.9206349206349206,
+          "f1": 0.943089430894309,
+          "support": 441
+        }
+      },
+      "matrix": [
+        [
+          333,
+          14
+        ],
+        [
+          35,
+          406
+        ]
+      ]
+    }
+  },
+  "three": {
+    "Klasa większościowa": {
+      "n": 1279,
+      "accuracy": 0.38389366692728694,
+      "macro_f1": 0.18493408662900188,
+      "classes": {
+        "negatywny": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 347
+        },
+        "neutralny": {
+          "precision": 0.38389366692728694,
+          "recall": 1.0,
+          "f1": 0.5548022598870056,
+          "support": 491
+        },
+        "pozytywny": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 441
+        }
+      },
+      "matrix": [
+        [
+          0,
+          347,
+          0
+        ],
+        [
+          0,
+          491,
+          0
+        ],
+        [
+          0,
+          441,
+          0
+        ]
+      ]
+    },
+    "cardiffnlp/twitter-roberta-base-sentiment-latest": {
+      "n": 1279,
+      "accuracy": 0.7763878029710711,
+      "macro_f1": 0.7796819801149759,
+      "classes": {
+        "negatywny": {
+          "precision": 0.7252475247524752,
+          "recall": 0.8443804034582133,
+          "f1": 0.7802929427430093,
+          "support": 347
+        },
+        "neutralny": {
+          "precision": 0.7261410788381742,
+          "recall": 0.7128309572301426,
+          "f1": 0.7194244604316546,
+          "support": 491
+        },
+        "pozytywny": {
+          "precision": 0.8905852417302799,
+          "recall": 0.7936507936507936,
+          "f1": 0.8393285371702638,
+          "support": 441
+        }
+      },
+      "matrix": [
+        [
+          293,
+          51,
+          3
+        ],
+        [
+          101,
+          350,
+          40
+        ],
+        [
+          10,
+          81,
+          350
+        ]
+      ]
+    }
+  }
+}

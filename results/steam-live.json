@@ -1,0 +1,173 @@
+{
+  "model_id": "steam-tfidf-v1-ba24d729088f",
+  "samples": [
+    {
+      "game": "Cyberpunk 2077",
+      "app_id": 1091500,
+      "n": 50,
+      "time_utc": "2026-12-13T17:34:37.264751+00:00",
+      "model_positive": 44,
+      "recommended": 47,
+      "matched": 47,
+      "shared_with_50": 50,
+      "texts_seen_in_training": 11,
+      "matrix": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          44
+        ]
+      ]
+    },
+    {
+      "game": "Cyberpunk 2077",
+      "app_id": 1091500,
+      "n": 100,
+      "time_utc": "2026-12-13T17:33:39.357613+00:00",
+      "model_positive": 90,
+      "recommended": 96,
+      "matched": 92,
+      "shared_with_50": 50,
+      "texts_seen_in_training": 19,
+      "matrix": [
+        [
+          3,
+          1
+        ],
+        [
+          7,
+          89
+        ]
+      ]
+    },
+    {
+      "game": "Wiedźmin 3",
+      "app_id": 292030,
+      "n": 50,
+      "time_utc": "2026-12-13T17:33:40.826296+00:00",
+      "model_positive": 35,
+      "recommended": 41,
+      "matched": 44,
+      "shared_with_50": 50,
+      "texts_seen_in_training": 10,
+      "matrix": [
+        [
+          9,
+          0
+        ],
+        [
+          6,
+          35
+        ]
+      ]
+    },
+    {
+      "game": "Wiedźmin 3",
+      "app_id": 292030,
+      "n": 100,
+      "time_utc": "2026-12-13T17:33:41.907949+00:00",
+      "model_positive": 70,
+      "recommended": 84,
+      "matched": 84,
+      "shared_with_50": 50,
+      "texts_seen_in_training": 16,
+      "matrix": [
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          69
+        ]
+      ]
+    },
+    {
+      "game": "GTA V Enhanced",
+      "app_id": 3240220,
+      "n": 50,
+      "time_utc": "2026-12-13T17:33:43.096988+00:00",
+      "model_positive": 37,
+      "recommended": 42,
+      "matched": 43,
+      "shared_with_50": 50,
+      "texts_seen_in_training": 10,
+      "matrix": [
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          36
+        ]
+      ]
+    },
+    {
+      "game": "GTA V Enhanced",
+      "app_id": 3240220,
+      "n": 100,
+      "time_utc": "2026-12-13T17:33:43.999440+00:00",
+      "model_positive": 79,
+      "recommended": 88,
+      "matched": 87,
+      "shared_with_50": 49,
+      "texts_seen_in_training": 15,
+      "matrix": [
+        [
+          10,
+          2
+        ],
+        [
+          11,
+          77
+        ]
+      ]
+    },
+    {
+      "game": "Counter-Strike 2",
+      "app_id": 730,
+      "n": 50,
+      "time_utc": "2026-12-13T17:33:45.843594+00:00",
+      "model_positive": 38,
+      "recommended": 45,
+      "matched": 41,
+      "shared_with_50": 50,
+      "texts_seen_in_training": 9,
+      "matrix": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          37
+        ]
+      ]
+    },
+    {
+      "game": "Counter-Strike 2",
+      "app_id": 730,
+      "n": 100,
+      "time_utc": "2026-12-13T17:33:47.095220+00:00",
+      "model_positive": 71,
+      "recommended": 81,
+      "matched": 78,
+      "shared_with_50": 48,
+      "texts_seen_in_training": 17,
+      "matrix": [
+        [
+          13,
+          6
+        ],
+        [
+          16,
+          65
+        ]
+      ]
+    }
+  ]
+}

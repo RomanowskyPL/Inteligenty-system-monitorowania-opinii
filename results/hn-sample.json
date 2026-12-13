@@ -1,0 +1,218 @@
+[
+  {
+    "post_id": 50875702,
+    "comment_id": 50876588,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50876606,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50876775,
+    "tfidf": "pozytywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50876784,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50876879,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50876980,
+    "tfidf": "pozytywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877035,
+    "tfidf": "negatywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50877101,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50877167,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877169,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50877233,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877309,
+    "tfidf": "pozytywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50877333,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877357,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877370,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877386,
+    "tfidf": "pozytywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50877403,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50877488,
+    "tfidf": "pozytywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877532,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50877561,
+    "tfidf": "pozytywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50877575,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877598,
+    "tfidf": "negatywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50877664,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50877694,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877744,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877801,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50877921,
+    "tfidf": "negatywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50877953,
+    "tfidf": "pozytywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50878068,
+    "tfidf": "negatywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50878254,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876802,
+    "comment_id": 50878305,
+    "tfidf": "negatywny",
+    "roberta": "neutralny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50878485,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50875702,
+    "comment_id": 50878504,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50878536,
+    "tfidf": "pozytywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50878598,
+    "tfidf": "pozytywny",
+    "roberta": "pozytywny"
+  },
+  {
+    "post_id": 50876644,
+    "comment_id": 50878712,
+    "tfidf": "negatywny",
+    "roberta": "negatywny"
+  }
+]

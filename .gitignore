@@ -1,10 +1,20 @@
 # Środowiska wirtualne
 venv/
+.venv/
+.ruff_cache/
+.pytest_cache/
 env/
 
 # Klucze API i zmienne środowiskowe
 .env
+.env.*
+.streamlit/secrets.toml
 
 # Pliki tymczasowe Pythona
 __pycache__/
 *.pyc
+
+# Dane lokalne aplikacji
+data/
+output/*.zip
+output/steam-pilot.json
